@@ -1,0 +1,10 @@
+data/raw/*
+data/processed/*
+models/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+reports/risk_map.html
